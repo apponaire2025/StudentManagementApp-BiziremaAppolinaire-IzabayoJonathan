@@ -1,0 +1,14 @@
+DROP DATABASE IF EXISTS studentdb;
+CREATE DATABASE studentdb;
+USE studentdb;
+
+CREATE TABLE students (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  regno VARCHAR(20) NOT NULL UNIQUE,
+  firstname VARCHAR(50) NOT NULL,
+  lastname VARCHAR(50) NOT NULL,
+  email VARCHAR(100),
+  phone VARCHAR(20),
+  dob DATE,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
